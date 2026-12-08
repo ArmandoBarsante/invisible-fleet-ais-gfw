@@ -1,0 +1,45 @@
+{
+  "area": "St_Petersburg",
+  "rows": 2336161,
+  "unique_MMSI": 1013,
+  "date_range": [
+    "2023-01-01",
+    "2024-10-31 23:58:19"
+  ],
+  "latitude": [
+    27.7292,
+    27.8006
+  ],
+  "longitude": [
+    -82.7873,
+    -82.7265
+  ],
+  "fully_duplicated_rows": 380,
+  "missing_coordinates": 0,
+  "bytes": 229840732,
+  "scope": "Regional bounding box before 305-m buffer and temporal filtering. Benchmark only; canonical data unchanged.",
+  "transfer": {
+    "start_utc": "2026-10-21 13:39:31 UTC",
+    "end_utc": "2026-10-21 13:39:47 UTC",
+    "elapsed_seconds": 16.085,
+    "success": true,
+    "bytes_on_disk": 229840732,
+    "mean_bytes_per_second": 14289134.7218,
+    "http_status": 200,
+    "curl_times": {
+      "redirect": 0,
+      "namelookup": 0.0097,
+      "connect": 0.0385,
+      "pretransfer": 0.0701,
+      "starttransfer": 0.2747,
+      "total": 16.0784
+    },
+    "R_version": "R version 4.4.2 (2024-10-31)",
+    "boundary": "Network transfer and writing regional export to external disk. Server preparation, extraction and filtering excluded. Failure kept separately; no automatic retries."
+  },
+  "md5": {
+    "[LOCAL_PATH_REMOVED]": "e48d5a27dc06ed2a2386c8d511047794",
+    "[EXTERNAL_PATH_REMOVED]": "e48d5a27dc06ed2a2386c8d511047794"
+  },
+  "identical_to_browser_download": true
+}

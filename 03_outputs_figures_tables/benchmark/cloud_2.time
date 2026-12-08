@@ -1,0 +1,21 @@
+Warning messages:
+1: package ‘readr’ was built under R version 4.4.3 
+2: package ‘dplyr’ was built under R version 4.4.3 
+       12.35 real        11.63 user         0.49 sys
+           272023552  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               24712  page reclaims
+                  57  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                2425  voluntary context switches
+                3251  involuntary context switches
+        151081307827  instructions retired
+         40735667783  cycles elapsed
+           225084376  peak memory footprint

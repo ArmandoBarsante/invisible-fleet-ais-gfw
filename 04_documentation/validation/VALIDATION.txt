@@ -1,0 +1,21 @@
+REPOSITORY RELEASE VALIDATION — 21 OCTOBER 2026
+Full execution completed successfully in R.
+Command: Rscript run.R --sensitivity --figures --cloud
+211 primary numerical checks passed, including corrected observation times
+within survey intervals and agreement between workbooks and the effort ledger.
+All supplementary, decomposition and S3 checks passed.
+10,904 optical AIS counts matched. All 2,440 scene-buffer cloud pixel summaries matched.
+Figures 2–11, Fig. S3.1 and updated Figs. S1.1, S1.6 and S1.7 regenerated.
+Blinded-assessment estimates and intervals matched.
+The corrected data retain 244 surveys, 5,014 speed observations and 4,973 with size.
+Total ISS effort is 241.783333 hours. No additional AIS messages or optical
+opportunities entered the selections after the author-confirmed time corrections.
+The obsolete timestamp sensitivity table is absent from the current workflow.
+
+Fixed resampling indices reproduce the original bootstrap realization;
+statistics are recalculated in R. Figure 3 uses the native R location bootstrap.
+R_benchmark/ retains the previously measured component runtimes. This validation
+run does not replace those benchmark measurements or rerun acquisition.
+The workflow uses supplied local satellite crops and spatially assigned AIS
+messages; it does not rerun upstream acquisition or detector execution.
+The October validation record is retained as historical evidence; see GITHUB_RELEASE_VALIDATION.txt for the public release check.

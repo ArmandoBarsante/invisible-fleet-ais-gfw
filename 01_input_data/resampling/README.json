@@ -1,0 +1,171 @@
+{
+  "purpose": "Fixed 1-based resampling indices preserve the published bootstrap realization when rerunning entirely in R. They are not precomputed statistics. Every estimate is recalculated from the data. R and NumPy seeds are not interchangeable.",
+  "files": [
+    {
+      "file": "speed_fast_exact_available.csv.gz",
+      "seed": 20261005,
+      "B": 5000,
+      "n": 14,
+      "note": "Published location order is in the speed reference table; original full RNG stream preserved."
+    },
+    {
+      "file": "speed_fast_exact_common.csv.gz",
+      "seed": 20261005,
+      "B": 5000,
+      "n": 14,
+      "note": "Published location order is in the speed reference table; original full RNG stream preserved."
+    },
+    {
+      "file": "speed_fast_week_available.csv.gz",
+      "seed": 20261005,
+      "B": 5000,
+      "n": 16,
+      "note": "Published location order is in the speed reference table; original full RNG stream preserved."
+    },
+    {
+      "file": "speed_fast_week_common.csv.gz",
+      "seed": 20261005,
+      "B": 5000,
+      "n": 14,
+      "note": "Published location order is in the speed reference table; original full RNG stream preserved."
+    },
+    {
+      "file": "speed_fast_study_available.csv.gz",
+      "seed": 20261005,
+      "B": 5000,
+      "n": 16,
+      "note": "Published location order is in the speed reference table; original full RNG stream preserved."
+    },
+    {
+      "file": "speed_fast_study_common.csv.gz",
+      "seed": 20261005,
+      "B": 5000,
+      "n": 14,
+      "note": "Published location order is in the speed reference table; original full RNG stream preserved."
+    },
+    {
+      "file": "speed_vh_exact_available.csv.gz",
+      "seed": 20261005,
+      "B": 5000,
+      "n": 14,
+      "note": "Published location order is in the speed reference table; original full RNG stream preserved."
+    },
+    {
+      "file": "speed_vh_exact_common.csv.gz",
+      "seed": 20261005,
+      "B": 5000,
+      "n": 14,
+      "note": "Published location order is in the speed reference table; original full RNG stream preserved."
+    },
+    {
+      "file": "speed_vh_week_available.csv.gz",
+      "seed": 20261005,
+      "B": 5000,
+      "n": 16,
+      "note": "Published location order is in the speed reference table; original full RNG stream preserved."
+    },
+    {
+      "file": "speed_vh_week_common.csv.gz",
+      "seed": 20261005,
+      "B": 5000,
+      "n": 14,
+      "note": "Published location order is in the speed reference table; original full RNG stream preserved."
+    },
+    {
+      "file": "speed_vh_study_available.csv.gz",
+      "seed": 20261005,
+      "B": 5000,
+      "n": 16,
+      "note": "Published location order is in the speed reference table; original full RNG stream preserved."
+    },
+    {
+      "file": "speed_vh_study_common.csv.gz",
+      "seed": 20261005,
+      "B": 5000,
+      "n": 14,
+      "note": "Published location order is in the speed reference table; original full RNG stream preserved."
+    },
+    {
+      "file": "size_exact_available.csv.gz",
+      "seed": 20261007,
+      "B": 5000,
+      "n": 14,
+      "note": "Alphabetical stratum-code order; identical draws shared by the three size categories."
+    },
+    {
+      "file": "size_exact_common.csv.gz",
+      "seed": 20261007,
+      "B": 5000,
+      "n": 14,
+      "note": "Alphabetical stratum-code order; identical draws shared by the three size categories."
+    },
+    {
+      "file": "size_week_available.csv.gz",
+      "seed": 20261007,
+      "B": 5000,
+      "n": 16,
+      "note": "Alphabetical stratum-code order; identical draws shared by the three size categories."
+    },
+    {
+      "file": "size_week_common.csv.gz",
+      "seed": 20261007,
+      "B": 5000,
+      "n": 14,
+      "note": "Alphabetical stratum-code order; identical draws shared by the three size categories."
+    },
+    {
+      "file": "size_study_available.csv.gz",
+      "seed": 20261007,
+      "B": 5000,
+      "n": 16,
+      "note": "Alphabetical stratum-code order; identical draws shared by the three size categories."
+    },
+    {
+      "file": "size_study_common.csv.gz",
+      "seed": 20261007,
+      "B": 5000,
+      "n": 14,
+      "note": "Alphabetical stratum-code order; identical draws shared by the three size categories."
+    },
+    {
+      "file": "decomposition_week_fast.csv.gz",
+      "seed": 20261009,
+      "B": 5000,
+      "n": 16,
+      "note": "Location order in decomposition_locations, original group order preserved."
+    },
+    {
+      "file": "decomposition_week_vh.csv.gz",
+      "seed": 20261009,
+      "B": 5000,
+      "n": 16,
+      "note": "Location order in decomposition_locations, original group order preserved."
+    },
+    {
+      "file": "decomposition_study_fast.csv.gz",
+      "seed": 20261009,
+      "B": 5000,
+      "n": 16,
+      "note": "Location order in decomposition_locations, original group order preserved."
+    },
+    {
+      "file": "decomposition_study_vh.csv.gz",
+      "seed": 20261009,
+      "B": 5000,
+      "n": 16,
+      "note": "Location order in decomposition_locations, original group order preserved."
+    },
+    {
+      "file": "cloud_calibration.csv.gz",
+      "seed": 20261005,
+      "B": 2000,
+      "note": "Original bootstrap draws for the blinded cloud assessment; same ordered observations used by blinded_review.R."
+    },
+    {
+      "file": "cloud_holdout.csv.gz",
+      "seed": 20261005,
+      "B": 2000,
+      "note": "Original bootstrap draws for the blinded cloud assessment; same ordered observations used by blinded_review.R."
+    }
+  ]
+}

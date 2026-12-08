@@ -1,0 +1,65 @@
+{
+  "date": "2026-10-05",
+  "status": "download_complete",
+  "external_root": "[EXTERNAL_PATH_REMOVED]",
+  "summary": {
+    "expected_scenes": 249,
+    "completed_scenes": 249,
+    "failed_scenes": 0,
+    "pending_scenes": 0,
+    "expected_location_scenes": 2440,
+    "completed_location_scenes": 2440,
+    "raster_files": 4880,
+    "local_raster_bytes": 46796463,
+    "baseline_matches": 2440,
+    "zero_water_support": 0,
+    "external_root": "[EXTERNAL_PATH_REMOVED]",
+    "errors": []
+  },
+  "verification": {
+    "verified_rasters": 4880,
+    "sha256_verified": true,
+    "rasters_reopened": true,
+    "class_counts_reconciled": true,
+    "failures": []
+  },
+  "source_catalog": "Copernicus Data Space OData public catalog, raw JSON retained per scene",
+  "raster_source": "Public Earth Search Sentinel-2 L2A COGs; Planetary Computer public fallback for 2024-01-23 T17RLL. SCL 20 m and TCI RGB 10 m. Provider recorded for fallback.",
+  "matching": "Same satellite, acquisition, orbit, tile and original GFW footprint tile timestamp (<=0.01 s for Earth Search), with matching baseline. Tied tile timestamps distinguished by nearest subsequent L2A processing time. One PC fallback uses unique matching acquisition/orbit/tile/baseline. Four initial associations corrected and archived. No substitution by clearer days.",
+  "spatial_support": "Original ISS buffer polygons plus 120 m context. Mask metrics use pixel-center inclusion at SCL native 20 m.",
+  "water_mask": "ESA WorldCover 2021 v200 class 80, fixed across scenes; nearest-neighbor alignment to SCL 20 m. Historical land-cover classification, not surveyed coastline; tidal edges and narrow channels require review.",
+  "invalid_scl": [
+    0,
+    1
+  ],
+  "obscured_scl": [
+    3,
+    8,
+    9,
+    10,
+    11
+  ],
+  "uncertain_scl": [
+    2,
+    7
+  ],
+  "strict_unusable_scl": [
+    2,
+    3,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "screening": "Exploratory only: valid coverage >=99%; thresholds 0/10/20% for buffer and fixed water mask. No final cloud criterion selected.",
+  "duplicate_acquisition_groups": 5,
+  "unresolved": [
+    "Visual quality of automatic SCL/cloud classification; visible RGB does not exclude thin cirrus.",
+    "WorldCover water boundary needs coastal/tidal validation.",
+    "Five shared datatake/tile keys have multiple products: four partial-granule pairs and one processing-version pair. Preserve provenance; reconcile observation denominator before activity analysis.",
+    "AIS pairing must cover newly eligible scenes before symmetric AIS/GFW activity comparison."
+  ],
+  "original_analysis": "Unchanged; manuscript and baseline data were not edited.",
+  "runtime": "[LOCAL_PATH_REMOVED]"
+}

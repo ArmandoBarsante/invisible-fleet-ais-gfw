@@ -1,0 +1,10 @@
+{
+  "seconds_median": 15.897906833000889,
+  "seconds_min": 15.40844825000022,
+  "seconds_max": 20.218364208998537,
+  "max_peak_rss_MiB": 90.859375,
+  "repetitions": 3,
+  "buffer_product_crops": 2440,
+  "product_ids": 249,
+  "mean_seconds_per_buffer_product": 0.006515535587295446
+}

@@ -1,0 +1,6 @@
+suppressPackageStartupMessages(library(digest))
+m<-read.csv('manifest.csv',stringsAsFactors=FALSE)
+stopifnot(all(file.exists(m$file)))
+actual<-vapply(m$file,function(p)digest(file=p,algo='sha256',serialize=FALSE),character(1))
+if(any(actual!=m$sha256))stop('Files differ from the distributed package: ',paste(m$file[actual!=m$sha256],collapse=', '))
+cat(nrow(m),'file hashes verified\n')

@@ -1,0 +1,8 @@
+library(ggplot2);library(patchwork)
+d<-read.csv('04_documentation/reference_results/analysis/sensitivity_agreement.csv');units<-unique(d$unit);units<-append(units[units!='Passage maximum (3-min gap)'],'Passage maximum (3-min gap)',after=7);d$unit<-factor(d$unit,levels=rev(units));d$scenario<-factor(d$scenario,levels=c('exact','week','study'),labels=c('Exact-match','Week-centered','Whole-study'))
+make<-function(metric,col,title,labels=TRUE){
+ z<-d[d$metric==metric,];p<-ggplot(z,aes(x=.data[[col]],y=unit,color=scenario,shape=scenario))+annotate('rect',xmin=-Inf,xmax=Inf,ymin=length(units)-.5,ymax=length(units)+.5,fill='#edf1f3')+geom_point(size=2.6,position=position_dodge(width=.3))+scale_color_manual(values=c('#99a6ad','#286ca6','#b96716'))+scale_shape_manual(values=c(15,16,17))+labs(x=if(col=='rho')"Spearman's rho with ISS" else 'MAE with ISS (percentage points)',y=NULL,title=title,color=NULL,shape=NULL)+theme_bw(base_size=13)+theme(panel.grid.major.y=element_blank(),panel.grid.minor=element_blank(),plot.title=element_text(face='bold',hjust=.5),legend.position='bottom')
+ if(!labels)p<-p+theme(axis.text.y=element_blank());if(col=='rho')p<-p+scale_x_continuous(limits=c(.3,1),breaks=seq(.3,1,.1));p
+}
+p<-(make('fast','rho','High speed (15–40 km/h)')+make('very_high','rho','Very high speed (>40 km/h)',FALSE))/(make('fast','mae_pp',NULL)+make('very_high','mae_pp',NULL,FALSE))+plot_layout(guides='collect')&theme(legend.position='bottom')
+dir.create('03_outputs_figures_tables/figS3',showWarnings=FALSE);ggsave('03_outputs_figures_tables/figS3/Fig_S3.png',p,width=15,height=12.5,dpi=240);ggsave('03_outputs_figures_tables/figS3/Fig_S3.pdf',p,width=15,height=12.5)

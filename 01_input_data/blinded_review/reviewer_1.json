@@ -1,0 +1,687 @@
+{
+  "schema": "SRS-cloud-review-v1",
+  "reviewer": "Assessor_1",
+  "exported_at": "",
+  "labels": [
+    {
+      "presentation_id": "R12a4189285",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R084e5f71ae",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R7ca45cc7b4",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "medium",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "Re1d24f1c1b",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "Re19325bb2b",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "Rd6683fc1c6",
+      "reviewer": "Assessor_1",
+      "decision": "unusable",
+      "confidence": "low",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R7cabecca59",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R775644c844",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R3ad388a9c5",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R3550002045",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R275f99445b",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "medium",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R9e33cc63a9",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "low",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R726ecb718b",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R9384f97e2e",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R9c13f1ce4d",
+      "reviewer": "Assessor_1",
+      "decision": "unusable",
+      "confidence": "medium",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R595aebdbc5",
+      "reviewer": "Assessor_1",
+      "decision": "unusable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "Rf722a43bf3",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "Rdf7052ed58",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "Redb3838245",
+      "reviewer": "Assessor_1",
+      "decision": "unusable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R4c359699ee",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R1336bdfb1f",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "Re8c7685973",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R1ccce6372d",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "medium",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R681676363d",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R2489b12dcf",
+      "reviewer": "Assessor_1",
+      "decision": "unusable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R8dc7973874",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "medium",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R072dc3cf71",
+      "reviewer": "Assessor_1",
+      "decision": "unusable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R68b34307cb",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R969e219bca",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "medium",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "Ra494496678",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R72bd3feb00",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "medium",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R7c4e67492b",
+      "reviewer": "Assessor_1",
+      "decision": "unusable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "Rad489501b6",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R5d2ada4450",
+      "reviewer": "Assessor_1",
+      "decision": "unusable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "Rba78bf9b7a",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R16688054e1",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R939d8712ac",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "Rd71f1f4fac",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "Ref51c10a39",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R454ea4a744",
+      "reviewer": "Assessor_1",
+      "decision": "unusable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "Rba396483a9",
+      "reviewer": "Assessor_1",
+      "decision": "unusable",
+      "confidence": "medium",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R9d076ff433",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "Rd869a71638",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R4d5cd5fa7c",
+      "reviewer": "Assessor_1",
+      "decision": "unusable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R71ad49892b",
+      "reviewer": "Assessor_1",
+      "decision": "uncertain",
+      "confidence": "low",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "Rbbbd604581",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "medium",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "Ra76ea0f1f7",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R470103d08b",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R7331cab669",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R4ee0afb291",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R1142305255",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R172f982ad6",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R9d6550fca9",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "Rc314fc8994",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "Rab793ee3de",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R96fc5c8a69",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R59f3ed3f29",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R2e17ef2dce",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R2b9dfc5eef",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R669a4808a2",
+      "reviewer": "Assessor_1",
+      "decision": "unusable",
+      "confidence": "medium",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R54341458d6",
+      "reviewer": "Assessor_1",
+      "decision": "unusable",
+      "confidence": "medium",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "Re55929e39e",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "Re7c69ba311",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "medium",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R766d395fbe",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "Rc2c12882c4",
+      "reviewer": "Assessor_1",
+      "decision": "unusable",
+      "confidence": "medium",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "Rf5012ff725",
+      "reviewer": "Assessor_1",
+      "decision": "unusable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R89adf11899",
+      "reviewer": "Assessor_1",
+      "decision": "unusable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R821ada1759",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R9fd3274bdd",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "medium",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R4374f6c282",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "medium",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R2587abf3b2",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "Ra5fa183c99",
+      "reviewer": "Assessor_1",
+      "decision": "unusable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R94343828e0",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R44a419a41f",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "medium",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "Rd245593f6d",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "Rb0c7336b92",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "medium",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "Re95f303c1d",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R916a492e5e",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R6d4b023ba6",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "Re740e31a3f",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "medium",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R1fb47eb67f",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "Ra42f391de3",
+      "reviewer": "Assessor_1",
+      "decision": "unusable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "Rcad2d53795",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "high",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R0704fa02c1",
+      "reviewer": "Assessor_1",
+      "decision": "unusable",
+      "confidence": "medium",
+      "notes": "",
+      "recorded_at": ""
+    },
+    {
+      "presentation_id": "R9e26880c8b",
+      "reviewer": "Assessor_1",
+      "decision": "usable",
+      "confidence": "medium",
+      "notes": "",
+      "recorded_at": ""
+    }
+  ]
+}

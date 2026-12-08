@@ -1,0 +1,67 @@
+Area,STRATUM_CODE,n_small,n_medium,n_large,n_total,pct_small,pct_medium,pct_large,Source,scale,Location,Label,Display,scenario
+Destin,D-DB-LB,96,265,31,392,24.489795918367346,67.60204081632654,7.908163265306122,SS_size,,Brooks Bridge Marina,1,1 - Brooks Bridge Marina,ISS
+Destin,D-DB-VB,5,11,3,19,26.31578947368421,57.89473684210526,15.789473684210526,SS_size,,East Bay,2,2 - East Bay,ISS
+Destin,D-EGV,24,72,44,140,17.142857142857142,51.42857142857143,31.428571428571427,SS_size,,Gulf Pass,3,3 - Gulf Pass,ISS
+Destin,D-EPB,87,105,22,214,40.654205607476634,49.06542056074766,10.280373831775702,SS_size,,Captain Leonard Destin Park,4,4 - Captain Leonard Destin Park,ISS
+Destin,D-EPCHBM,95,211,133,439,21.64009111617312,48.06378132118451,30.29612756264237,SS_size,,Harbor Bridge Marina,5,5 - Harbor Bridge Marina,ISS
+Destin,D-EPCLB,55,66,36,157,35.031847133757964,42.038216560509554,22.929936305732483,SS_size,,East Pass Channel,6,6 - East Pass Channel,ISS
+Destin,D-EPI,53,227,92,372,14.24731182795699,61.02150537634409,24.731182795698924,SS_size,,East Pass Inlet,7,7 - East Pass Inlet,ISS
+Sarasota,SR-BSPCB,151,83,29,263,57.41444866920152,31.55893536121673,11.02661596958175,SS_size,,South Lido Key,17,17 - South Lido Key,ISS
+Sarasota,SR-NPBS,68,127,27,222,30.63063063063063,57.207207207207205,12.16216216216216,SS_size,,New Pass Bay South,18,18 - New Pass Bay South,ISS
+Sarasota,SR-NPCB,71,130,14,215,33.02325581395349,60.46511627906977,6.511627906976744,SS_size,,New Pass Bridge,19,19 - New Pass Bridge,ISS
+Sarasota,SR-RB,119,180,40,339,35.10324483775811,53.09734513274336,11.799410029498524,SS_size,,Roberts Bay Bridge,16,16 - Roberts Bay Bridge,ISS
+Sarasota,SR-SGV,13,25,7,45,28.88888888888889,55.55555555555556,15.555555555555555,SS_size,,South Gulf,20,20 - South Gulf,ISS
+St. Petersburg,SP-BCM,82,149,30,261,31.417624521072796,57.088122605363985,11.494252873563218,SS_size,,Boca Ciega Middle,8,8 - Boca Ciega Middle,ISS
+St. Petersburg,SP-BPCD,112,268,26,406,27.58620689655172,66.00985221674877,6.403940886699507,SS_size,,Egan Park,9,9 - Egan Park,ISS
+St. Petersburg,SP-BPCE,63,106,19,188,33.51063829787234,56.38297872340426,10.106382978723405,SS_size,,Sunset Park,10,10 - Sunset Park,ISS
+St. Petersburg,SP-JPC,94,181,35,310,30.322580645161292,58.38709677419355,11.290322580645162,SS_size,,John's Pass Channel,11,11 - John's Pass Channel,ISS
+St. Petersburg,SP-JPCA,123,141,37,301,40.863787375415285,46.84385382059801,12.29235880398671,SS_size,,John's Pass Bridge,12,12 - John's Pass Bridge,ISS
+St. Petersburg,SP-JPCB,141,146,32,319,44.20062695924765,45.76802507836991,10.031347962382446,SS_size,,Village and Boardwalk,13,13 - Village and Boardwalk,ISS
+St. Petersburg,SP-JPCC,88,55,3,146,60.273972602739725,37.67123287671233,2.0547945205479454,SS_size,,Jungle Prada & de Navarez Park,14,14 - Jungle Prada & de Navarez Park,ISS
+St. Petersburg,SP-NGV,92,119,14,225,40.888888888888886,52.888888888888886,6.222222222222222,SS_size,,North Gulf,15,15 - North Gulf,ISS
+Destin,D-DB-LB,0,2,3,5,0.0,40.0,60.0,AIS_exactMatch_MMSIperDay_size,exact,Brooks Bridge Marina,1,1 - Brooks Bridge Marina,AIS (exact)
+Destin,D-DB-VB,0,0,1,1,0.0,0.0,100.0,AIS_exactMatch_MMSIperDay_size,exact,East Bay,2,2 - East Bay,AIS (exact)
+Destin,D-EGV,0,4,1,5,0.0,80.0,20.0,AIS_exactMatch_MMSIperDay_size,exact,Gulf Pass,3,3 - Gulf Pass,AIS (exact)
+Destin,D-EPB,0,4,1,5,0.0,80.0,20.0,AIS_exactMatch_MMSIperDay_size,exact,Captain Leonard Destin Park,4,4 - Captain Leonard Destin Park,AIS (exact)
+Destin,D-EPCHBM,0,6,1,7,0.0,85.71428571428571,14.285714285714286,AIS_exactMatch_MMSIperDay_size,exact,Harbor Bridge Marina,5,5 - Harbor Bridge Marina,AIS (exact)
+Destin,D-EPCLB,0,1,0,1,0.0,100.0,0.0,AIS_exactMatch_MMSIperDay_size,exact,East Pass Channel,6,6 - East Pass Channel,AIS (exact)
+Destin,D-EPI,0,2,1,3,0.0,66.66666666666667,33.333333333333336,AIS_exactMatch_MMSIperDay_size,exact,East Pass Inlet,7,7 - East Pass Inlet,AIS (exact)
+Sarasota,SR-NPBS,0,1,3,4,0.0,25.0,75.0,AIS_exactMatch_MMSIperDay_size,exact,New Pass Bay South,18,18 - New Pass Bay South,AIS (exact)
+Sarasota,SR-NPCB,0,1,0,1,0.0,100.0,0.0,AIS_exactMatch_MMSIperDay_size,exact,New Pass Bridge,19,19 - New Pass Bridge,AIS (exact)
+Sarasota,SR-RB,0,4,2,6,0.0,66.66666666666667,33.333333333333336,AIS_exactMatch_MMSIperDay_size,exact,Roberts Bay Bridge,16,16 - Roberts Bay Bridge,AIS (exact)
+Sarasota,SR-SGV,0,1,0,1,0.0,100.0,0.0,AIS_exactMatch_MMSIperDay_size,exact,South Gulf,20,20 - South Gulf,AIS (exact)
+St. Petersburg,SP-BCM,0,5,2,7,0.0,71.42857142857143,28.571428571428573,AIS_exactMatch_MMSIperDay_size,exact,Boca Ciega Middle,8,8 - Boca Ciega Middle,AIS (exact)
+St. Petersburg,SP-BPCD,0,2,0,2,0.0,100.0,0.0,AIS_exactMatch_MMSIperDay_size,exact,Egan Park,9,9 - Egan Park,AIS (exact)
+St. Petersburg,SP-NGV,0,1,0,1,0.0,100.0,0.0,AIS_exactMatch_MMSIperDay_size,exact,North Gulf,15,15 - North Gulf,AIS (exact)
+Destin,D-DB-LB,2,99,196,297,0.6734006734006734,33.333333333333336,65.993265993266,AIS_weekCentered_MMSIperDay_size,week,Brooks Bridge Marina,1,1 - Brooks Bridge Marina,AIS (week)
+Destin,D-DB-VB,0,47,52,99,0.0,47.474747474747474,52.525252525252526,AIS_weekCentered_MMSIperDay_size,week,East Bay,2,2 - East Bay,AIS (week)
+Destin,D-EGV,5,87,59,151,3.3112582781456954,57.615894039735096,39.0728476821192,AIS_weekCentered_MMSIperDay_size,week,Gulf Pass,3,3 - Gulf Pass,AIS (week)
+Destin,D-EPB,17,194,106,317,5.3627760252365935,61.198738170347006,33.4384858044164,AIS_weekCentered_MMSIperDay_size,week,Captain Leonard Destin Park,4,4 - Captain Leonard Destin Park,AIS (week)
+Destin,D-EPCHBM,13,228,114,355,3.661971830985915,64.22535211267606,32.11267605633803,AIS_weekCentered_MMSIperDay_size,week,Harbor Bridge Marina,5,5 - Harbor Bridge Marina,AIS (week)
+Destin,D-EPCLB,3,100,84,187,1.60427807486631,53.475935828877006,44.919786096256686,AIS_weekCentered_MMSIperDay_size,week,East Pass Channel,6,6 - East Pass Channel,AIS (week)
+Destin,D-EPI,5,183,114,302,1.6556291390728477,60.59602649006622,37.74834437086093,AIS_weekCentered_MMSIperDay_size,week,East Pass Inlet,7,7 - East Pass Inlet,AIS (week)
+Sarasota,SR-BSPCB,1,36,9,46,2.1739130434782608,78.26086956521739,19.565217391304348,AIS_weekCentered_MMSIperDay_size,week,South Lido Key,17,17 - South Lido Key,AIS (week)
+Sarasota,SR-NPBS,4,213,105,322,1.2422360248447204,66.14906832298136,32.608695652173914,AIS_weekCentered_MMSIperDay_size,week,New Pass Bay South,18,18 - New Pass Bay South,AIS (week)
+Sarasota,SR-NPCB,2,60,1,63,3.1746031746031744,95.23809523809524,1.5873015873015872,AIS_weekCentered_MMSIperDay_size,week,New Pass Bridge,19,19 - New Pass Bridge,AIS (week)
+Sarasota,SR-RB,4,192,69,265,1.509433962264151,72.45283018867924,26.0377358490566,AIS_weekCentered_MMSIperDay_size,week,Roberts Bay Bridge,16,16 - Roberts Bay Bridge,AIS (week)
+Sarasota,SR-SGV,0,47,12,59,0.0,79.66101694915254,20.338983050847457,AIS_weekCentered_MMSIperDay_size,week,South Gulf,20,20 - South Gulf,AIS (week)
+St. Petersburg,SP-BCM,5,226,109,340,1.4705882352941178,66.47058823529412,32.05882352941177,AIS_weekCentered_MMSIperDay_size,week,Boca Ciega Middle,8,8 - Boca Ciega Middle,AIS (week)
+St. Petersburg,SP-BPCD,6,157,44,207,2.898550724637681,75.84541062801932,21.256038647342994,AIS_weekCentered_MMSIperDay_size,week,Egan Park,9,9 - Egan Park,AIS (week)
+St. Petersburg,SP-BPCE,1,15,0,16,6.25,93.75,0.0,AIS_weekCentered_MMSIperDay_size,week,Sunset Park,10,10 - Sunset Park,AIS (week)
+St. Petersburg,SP-NGV,4,14,0,18,22.22222222222222,77.77777777777777,0.0,AIS_weekCentered_MMSIperDay_size,week,North Gulf,15,15 - North Gulf,AIS (week)
+Destin,D-DB-LB,32,783,1745,2560,1.25,30.5859375,68.1640625,AIS_wholeStudy_MMSIperDay_size,study,Brooks Bridge Marina,1,1 - Brooks Bridge Marina,AIS (study)
+Destin,D-DB-VB,23,473,806,1302,1.7665130568356375,36.32872503840246,61.904761904761905,AIS_wholeStudy_MMSIperDay_size,study,East Bay,2,2 - East Bay,AIS (study)
+Destin,D-EGV,36,663,608,1307,2.754399387911247,50.726855394032135,46.518745218056615,AIS_wholeStudy_MMSIperDay_size,study,Gulf Pass,3,3 - Gulf Pass,AIS (study)
+Destin,D-EPB,110,1104,914,2128,5.169172932330827,51.8796992481203,42.95112781954887,AIS_wholeStudy_MMSIperDay_size,study,Captain Leonard Destin Park,4,4 - Captain Leonard Destin Park,AIS (study)
+Destin,D-EPCHBM,101,1365,897,2363,4.274227676682184,57.7655522640711,37.96022005924672,AIS_wholeStudy_MMSIperDay_size,study,Harbor Bridge Marina,5,5 - Harbor Bridge Marina,AIS (study)
+Destin,D-EPCLB,32,600,593,1225,2.6122448979591835,48.97959183673469,48.40816326530612,AIS_wholeStudy_MMSIperDay_size,study,East Pass Channel,6,6 - East Pass Channel,AIS (study)
+Destin,D-EPI,39,1127,860,2026,1.92497532082922,55.62685093780849,42.44817374136229,AIS_wholeStudy_MMSIperDay_size,study,East Pass Inlet,7,7 - East Pass Inlet,AIS (study)
+Sarasota,SR-BSPCB,3,244,108,355,0.8450704225352113,68.73239436619718,30.422535211267604,AIS_wholeStudy_MMSIperDay_size,study,South Lido Key,17,17 - South Lido Key,AIS (study)
+Sarasota,SR-NPBS,34,1935,998,2967,1.1459386585776878,65.21739130434783,33.63667003707449,AIS_wholeStudy_MMSIperDay_size,study,New Pass Bay South,18,18 - New Pass Bay South,AIS (study)
+Sarasota,SR-NPCB,12,443,4,459,2.6143790849673203,96.51416122004358,0.8714596949891068,AIS_wholeStudy_MMSIperDay_size,study,New Pass Bridge,19,19 - New Pass Bridge,AIS (study)
+Sarasota,SR-RB,27,1466,454,1947,1.386748844375963,75.29532614278376,23.317925012840263,AIS_wholeStudy_MMSIperDay_size,study,Roberts Bay Bridge,16,16 - Roberts Bay Bridge,AIS (study)
+Sarasota,SR-SGV,3,302,108,413,0.7263922518159807,73.12348668280872,26.150121065375306,AIS_wholeStudy_MMSIperDay_size,study,South Gulf,20,20 - South Gulf,AIS (study)
+St. Petersburg,SP-BCM,44,1796,843,2683,1.6399552739470742,66.93999254565784,31.42005218039508,AIS_wholeStudy_MMSIperDay_size,study,Boca Ciega Middle,8,8 - Boca Ciega Middle,AIS (study)
+St. Petersburg,SP-BPCD,73,1265,346,1684,4.334916864608076,75.1187648456057,20.546318289786225,AIS_wholeStudy_MMSIperDay_size,study,Egan Park,9,9 - Egan Park,AIS (study)
+St. Petersburg,SP-BPCE,5,105,1,111,4.504504504504505,94.5945945945946,0.9009009009009008,AIS_wholeStudy_MMSIperDay_size,study,Sunset Park,10,10 - Sunset Park,AIS (study)
+St. Petersburg,SP-NGV,14,75,4,93,15.053763440860216,80.64516129032258,4.301075268817204,AIS_wholeStudy_MMSIperDay_size,study,North Gulf,15,15 - North Gulf,AIS (study)

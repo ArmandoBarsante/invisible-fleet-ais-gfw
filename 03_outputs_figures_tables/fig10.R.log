@@ -1,0 +1,7 @@
+Warning messages:
+1: package ‘readr’ was built under R version 4.4.3 
+2: package ‘dplyr’ was built under R version 4.4.3 
+There were 50 or more warnings (use warnings() to see the first 50)
+Saved:
+- 03_outputs_figures_tables/fig9_fig10/Fig10_location_size_composition_corrected.png
+- 03_outputs_figures_tables/fig9_fig10/Fig10_location_size_composition_corrected.pdf

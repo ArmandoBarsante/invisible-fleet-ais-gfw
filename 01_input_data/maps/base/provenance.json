@@ -1,0 +1,25 @@
+{
+  "source": "ESA WorldCover 2021 v200, class 80 permanent water; other valid classes shown as land",
+  "bounds_wgs84": {
+    "Destin": [
+      -86.615,
+      30.365,
+      -86.49,
+      30.423
+    ],
+    "St. Petersburg": [
+      -82.801,
+      27.718,
+      -82.711,
+      27.808
+    ],
+    "Sarasota": [
+      -82.596,
+      27.267,
+      -82.526,
+      27.354
+    ]
+  },
+  "doi": "10.5281/zenodo.7254221",
+  "purpose": "Cartographic background only; analytical cloud masks and speed data unchanged"
+}

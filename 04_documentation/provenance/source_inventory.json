@@ -1,0 +1,470 @@
+[
+  {
+    "file": "01_input_data/iss_workbooks/Sr_Pete_CLEANED.xlsx",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "c3527d99843e415614ad8d5a24aa9a7c12792436191899dc2c76fed40a12412a",
+    "bytes": 272802
+  },
+  {
+    "file": "01_input_data/iss_workbooks/Sarasota_CLEANED.xlsx",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "a9f7f92a6a409112b775f3f15c49aa465a633aed1440ea75029f3b1f27a4cde7",
+    "bytes": 142566
+  },
+  {
+    "file": "01_input_data/iss_workbooks/Destin_CLEANED.xlsx",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "e9ded913de7c0a6038189d6f4f0f3ee538ba77ecdd8c46c25294117f858ec366",
+    "bytes": 218857
+  },
+  {
+    "file": "01_input_data/iss/ISS_speed_5014_records.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "fb0c2fb4318e7e2bda96b8dca0089e8540033d432149e3122e6428da34dd4de6",
+    "bytes": 2208622
+  },
+  {
+    "file": "01_input_data/iss/ISS_speed_size_4973_records.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "671a2234cbbff904b62a562cf7da09d51a6da60db94128c6038689f1fecbf59e",
+    "bytes": 2190617
+  },
+  {
+    "file": "01_input_data/iss/ISS_effort_244_surveys.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "73e3439a9fbb0e2dd298f3685f0fa2f398e5767aa76111c861f685a4bceae385",
+    "bytes": 78647
+  },
+  {
+    "file": "01_input_data/iss/ISS_all_5046_records.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "c9e86f91055c0d0f5c56cf0662c7fa9d11caeb8ac789de3a6104d7108c41e494",
+    "bytes": 2223432
+  },
+  {
+    "file": "01_input_data/iss/ISS_unlinked_32_records.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "6877347eac3c9a9e27d49f0a0a17d81b87b796dc2bebf2a06918738ed3d1b793",
+    "bytes": 15336
+  },
+  {
+    "file": "01_input_data/iss/ISS_effort_by_location.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "913d7185b4f542a1c2fb80f86aef8bfd74583aeedb799962035d2222eeb41422",
+    "bytes": 628
+  },
+  {
+    "file": "01_input_data/ais/effort_ledger.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "8377f071d6485708c5393af6d6ea9c6d4dfc2d3a9d4d9e3488e70acbc116988d",
+    "bytes": 60445
+  },
+  {
+    "file": "01_input_data/ais/Sarasota_joined_details.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "d9a0404efbb0372deee44e29c96a3f9850da75fc7b722b9a1e1b4d7157c448fe",
+    "bytes": 2873530
+  },
+  {
+    "file": "01_input_data/ais/St. Petersburg_joined_details.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "86d9acdda89aa5aae17669e7f36d9d120d32671381c7b228c9456550aa60a265",
+    "bytes": 2555794
+  },
+  {
+    "file": "01_input_data/ais/Destin_joined_details.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "cd01e45739b3d101ff40deefc19b5fe14de7567c1de7ab5a9d5bbe2eb81cd269",
+    "bytes": 6976932
+  },
+  {
+    "file": "01_input_data/buffers/Sarasota_buffers.gpkg",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "c884929bcbadeefeff1ab0c0dcd924b2063df7cb7691b8f406c3dc0d15df2dbc",
+    "bytes": 110592
+  },
+  {
+    "file": "01_input_data/buffers/Destin_buffers.gpkg",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "0f896dc33f2e35b2ef64839c3b3ec81f5f46e81d320b1bf1d5dc51aacd044639",
+    "bytes": 114688
+  },
+  {
+    "file": "01_input_data/buffers/St. Petersburg_buffers.gpkg",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "fc8a6409445cb80d14cf00a9e9805dac26c4eacf7eb296cd3fe9e13621533d94",
+    "bytes": 114688
+  },
+  {
+    "file": "01_input_data/ais/AIS_selected_week.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "1764bf60326124827fd5e335b40cd70ec20de76f9e88b8a5c0108b854b6b6eb8",
+    "bytes": 1697633
+  },
+  {
+    "file": "01_input_data/ais/AIS_selected_exact.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "047f7f826ef0757ec4405780c34e5c7d221166ebb81f0f3361c80aa228eebadd",
+    "bytes": 17139
+  },
+  {
+    "file": "01_input_data/ais/AIS_selected_study.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "68f3f702ab5ca5559f3f121dd5303c560a8e8293c0c5c80a852aa8d2d0438c11",
+    "bytes": 12848435
+  },
+  {
+    "file": "01_input_data/ais/AIS_units_exact.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "6740764c22cac8a82bf29701a29782ffff96ec0840dbfdf25e5f8f8016e21fba",
+    "bytes": 2835
+  },
+  {
+    "file": "01_input_data/ais/AIS_units_study.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "0620f0869347be699f628506e47b884ffdfa2767dcf8b822c19fdbbadebaad22",
+    "bytes": 1420257
+  },
+  {
+    "file": "01_input_data/ais/AIS_units_week.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "415d34c2edee597460dbadc07608fa77f263e69d7d7ffc8117fe45212e68527b",
+    "bytes": 183254
+  },
+  {
+    "file": "01_input_data/fig3/survey_inputs_244.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "977b4519951852dd3fc6a5b23e74cfd0b79c5169cfedfac1038cdea195da6594",
+    "bytes": 80271
+  },
+  {
+    "file": "04_documentation/reference_results/fig3/AIS_representation_location_level_summary.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "3552a75a10aa1258003d246d75e2c94867993b2a7bc31f7f828222117e87a6c9",
+    "bytes": 1569
+  },
+  {
+    "file": "04_documentation/reference_results/fig3/bootstrap_replicates.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "545ceea7b7752f9edb18e0a65e4011cfe6ad206fd48408265ed23dd4158a9b3f",
+    "bytes": 784201
+  },
+  {
+    "file": "04_documentation/reference_results/fig3/AIS_representation_summary_bootstrap.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "40991dabb112df513c427af5275ee96af6ba97dc3f39b0c2664c5c4276db03a9",
+    "bytes": 582
+  },
+  {
+    "file": "01_input_data/fig3/AIS_representation_location_level_summary.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "3552a75a10aa1258003d246d75e2c94867993b2a7bc31f7f828222117e87a6c9",
+    "bytes": 1569
+  },
+  {
+    "file": "04_documentation/reference_results/analysis/optical_pairing_reconciled.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "c891d9fd546cda93c869a573f6f2588760d2cd15476011d581cd57296bbb0732",
+    "bytes": 2663817
+  },
+  {
+    "file": "04_documentation/reference_results/analysis/AIS_units_exact.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "6740764c22cac8a82bf29701a29782ffff96ec0840dbfdf25e5f8f8016e21fba",
+    "bytes": 2835
+  },
+  {
+    "file": "04_documentation/reference_results/analysis/AIS_units_study.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "0620f0869347be699f628506e47b884ffdfa2767dcf8b822c19fdbbadebaad22",
+    "bytes": 1420257
+  },
+  {
+    "file": "04_documentation/reference_results/analysis/S2_4_screen_check.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "34f5e5b701046feb150aa1f0c24bf4028f8719be63d1a8c20df3f4d0df531598",
+    "bytes": 532
+  },
+  {
+    "file": "04_documentation/reference_results/analysis/AIS_units_week.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "415d34c2edee597460dbadc07608fa77f263e69d7d7ffc8117fe45212e68527b",
+    "bytes": 183254
+  },
+  {
+    "file": "04_documentation/reference_results/analysis/sensitivity_agreement.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "f907048e0c57bd7073d75e5453af85778077fe3c30ea8753547750077090e1bc",
+    "bytes": 10088
+  },
+  {
+    "file": "04_documentation/reference_results/analysis/survey_activity.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "a34af758d3f1981103fb8577b4f13242aecfd2a77817d145b022d36c5b9ea44b",
+    "bytes": 563
+  },
+  {
+    "file": "04_documentation/reference_results/analysis/S1_4_speed_bootstrap.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "feec1b4173ee7f631bdc687e608c52da161a4355c93b0a8790fce6e699f6015e",
+    "bytes": 3243
+  },
+  {
+    "file": "04_documentation/reference_results/analysis/sensitivity_diagnostics.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "5e3be51f6646124c93be8d69a0a9d890243018d2a42c51f3d41bfc26971adfba",
+    "bytes": 772
+  },
+  {
+    "file": "04_documentation/reference_results/analysis/S1_3_activity.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "3bf0e2285e392b6c6acceb93108ebef5e202d591235739c3824c715f566e50fa",
+    "bytes": 1562
+  },
+  {
+    "file": "04_documentation/reference_results/analysis/size_pooled.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "2a577a7030d5a6c79477241c054a539f5f279ab2d8997e0b4f54f9f392df7312",
+    "bytes": 660
+  },
+  {
+    "file": "04_documentation/reference_results/analysis/S1_5_decomposition_summary.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "bc90fcb9c7a031b709696644e0f9a8022b4df276b17fb1a4135ece933f2d6cce",
+    "bytes": 1378
+  },
+  {
+    "file": "04_documentation/reference_results/analysis/sensitivity_location_values.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "d9b8de3862821a43de4f998d459677e2f20de9d2c0332bceb9f62704fee907de",
+    "bytes": 42256
+  },
+  {
+    "file": "04_documentation/reference_results/analysis/S2_2_pairing.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "590169ed4e036610c0532da65b53132be8639a54c007c1b1257f73f2fed01349",
+    "bytes": 428
+  },
+  {
+    "file": "04_documentation/reference_results/analysis/S1_4_size_bootstrap.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "0312f76b753985e2fe3e9e6f1ef5e2d34d74292229bf21fe68a51dc9ee58c9cb",
+    "bytes": 2896
+  },
+  {
+    "file": "04_documentation/reference_results/analysis/S1_5_decomposition_locations.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "3da2effb3789f20d972e2bb96efba57b09b19442276601737a0945e43291edc2",
+    "bytes": 7614
+  },
+  {
+    "file": "04_documentation/reference_results/analysis/AIS_flow.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "27854e87510f1903a9d1fb68cb4259068cd1d08c2e652f45e6308ccdb65acd35",
+    "bytes": 93
+  },
+  {
+    "file": "04_documentation/reference_results/analysis/SpeedRegimes_summary_byArea_STRATUM_CODE.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "7af59f7a5553d7c7377508194de40cb1e634f995cc51fd1eba71fa39f61d6965",
+    "bytes": 1725
+  },
+  {
+    "file": "01_input_data/optical/AIS_optical_pairing_from_raw.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "89874a4c7f341bd39ac05a2bde53b3761d2bd836ef50beb59f551e3a0fc50487",
+    "bytes": 1009219
+  },
+  {
+    "file": "01_input_data/optical/S1_3_rebuilt_from_messages.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "d433cb84265025a395e907c258fcfa98a3e4e643b514f17172e2c5262a6c76cc",
+    "bytes": 1562
+  },
+  {
+    "file": "01_input_data/optical/optical_pairing_reconciled.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "c891d9fd546cda93c869a573f6f2588760d2cd15476011d581cd57296bbb0732",
+    "bytes": 2663817
+  },
+  {
+    "file": "01_input_data/cloud/opportunities.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "3cb237ca225d4b4b10b7a4b88de5fad7ebd48b94af4bde5fe8f34c767a3d7ec8",
+    "bytes": 727973
+  },
+  {
+    "file": "01_input_data/cloud/local_cloud_metrics.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "415271aef237fdfc1d9a9ce08368ec69c805b77dd03dc95f50ce2e66f8b30368",
+    "bytes": 1765014
+  },
+  {
+    "file": "01_input_data/cloud/opportunities_with_local_cloud.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "e1d2e4dcd7af105f921a4bcbd845ffa18a85de2bf4f456dc255bb322271d3026",
+    "bytes": 2510860
+  },
+  {
+    "file": "01_input_data/cloud/fixed_water_mask_audit.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "c1ef0494741d74cf5f46c0d777da8adf1ab59ebe6bb8e04062c9e90694aaa824",
+    "bytes": 2382
+  },
+  {
+    "file": "01_input_data/cloud/water_sources.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "ebeb23eeb4e79986a42bf0c4bc94532d50f293e8139ec7b4729c99976733f659",
+    "bytes": 4950
+  },
+  {
+    "file": "01_input_data/cloud/buffers.geojson",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "5d3209d2c6da29d046d1fc68899efd9f64f83539b2b3d2a40a43f2d71eb8a10d",
+    "bytes": 114234
+  },
+  {
+    "file": "01_input_data/cloud/manifest.json",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "17da551cd796ad6af65d7c55626cf4e09dcc2d32e19287f2585e80f0af82aaec",
+    "bytes": 2694
+  },
+  {
+    "file": "01_input_data/cloud/verification.json",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "bb28c28e9a24be0ec8ff2031da85faf46e68ae2a7a6e007108ca36d681151ffe",
+    "bytes": 138
+  },
+  {
+    "file": "01_input_data/blinded_review/protocol.json",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "e6e13c52a9beeb250c69821169b7901d870e7cbd529982144deb082f18c59023",
+    "bytes": 2838
+  },
+  {
+    "file": "01_input_data/blinded_review/sample_key.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "cdae6c990f3df7345bc921b78cfbcebd3ba10b454ea4d12eb8032ad39efdd67b",
+    "bytes": 88909
+  },
+  {
+    "file": "01_input_data/blinded_review/presentation_key.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "b705f25c4c231f70a28696e0e86d6d97eeb8d3c064f3a4df227b9622e70e3374",
+    "bytes": 2573
+  },
+  {
+    "file": "01_input_data/blinded_review/automatic_flags.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "0faa0a1b0fdeb12a23046d1eba2390d6d9cc292120bacc33f6b1f30c5b985e9c",
+    "bytes": 229590
+  },
+  {
+    "file": "01_input_data/blinded_review/locked_rule.json",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "a565ed09f61480e1d22ff32a5207870aaba56540e7f5858b23884da1e0d4e72c",
+    "bytes": 588
+  },
+  {
+    "file": "01_input_data/blinded_review/calibration_results.json",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "f7eb72774ceb43cda893146c8d4c284e7a1c233f6b0ee508760d5ad5c7baaab5",
+    "bytes": 8994
+  },
+  {
+    "file": "01_input_data/blinded_review/holdout_results.json",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "ea29b41817401901039abde5ce2054f90febeacb0b2de106c4c7fa94b9824d43",
+    "bytes": 2988
+  },
+  {
+    "file": "01_input_data/size/SizeComp_bars_corrected.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "3b12fbf1adc7b1851c6f527d0e8e339c29a59b65ef8988f2bd0371db89af3010",
+    "bytes": 10290
+  },
+  {
+    "file": "01_input_data/size/SizeComp_summary_corrected.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "3b12fbf1adc7b1851c6f527d0e8e339c29a59b65ef8988f2bd0371db89af3010",
+    "bytes": 10290
+  },
+  {
+    "file": "01_input_data/size/Bootstrap_corrected_5000.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "0312f76b753985e2fe3e9e6f1ef5e2d34d74292229bf21fe68a51dc9ee58c9cb",
+    "bytes": 2896
+  },
+  {
+    "file": "01_input_data/size/Fig11_records_corrected.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "c243e8855a5e668c6cc5ac875245222088d8494af6dc29368df7feae6c10986a",
+    "bytes": 6135994
+  },
+  {
+    "file": "01_input_data/size/Fig11_summary_independent.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "93a520182ea0b915cb2037bb9a38590cadd2c7e1d93e363dc72d7d167fca0128",
+    "bytes": 11376
+  },
+  {
+    "file": "01_input_data/maps/map_values_all_80_combinations.csv",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "3735f8d85a1f908e424de9db2e99db8d67e98ba6cca54598f17bcd61f909f2c1",
+    "bytes": 7667
+  },
+  {
+    "file": "01_input_data/maps/base/provenance.json",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "08048f8c419028b9957bdc3079178693463da4e740a894a902c59e99665931ad",
+    "bytes": 505
+  },
+  {
+    "file": "01_input_data/maps/base/St. Petersburg.tif",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "5f61e7ce65585c29eb3d9f3c718988d2d8994716ba0c1594df9a5136b92cfeed",
+    "bytes": 81625
+  },
+  {
+    "file": "01_input_data/maps/base/Sarasota.tif",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "c4817c7f87803c3e88ab22f5a700c627b4869c829fe5c983d4d27f7a4a5759d7",
+    "bytes": 63120
+  },
+  {
+    "file": "01_input_data/maps/base/Destin.tif",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "0c67b02bb6dd405540bf2f6d2eb48c475c9c93269a4cbba17d4fcd99ccf7ba7b",
+    "bytes": 39288
+  },
+  {
+    "file": "04_documentation/reference_results/benchmark/benchmark_cloud_summary.json",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "41d89a5dfd0c793713fcc4e20c8da1e679002b1382d8698df9eaced8aac2d601",
+    "bytes": 281
+  },
+  {
+    "file": "04_documentation/reference_results/benchmark/benchmark_STATUS.json",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "8c6b66fc9431f347519729631a28f2e5cc9e026be8f6f169284e76af32649bc0",
+    "bytes": 13675
+  },
+  {
+    "file": "04_documentation/reference_results/benchmark/benchmark_summary.json",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "c17594fa14dc60500a9a255dbd8cea33328d5ae8d0963e91106e25e0568c5330",
+    "bytes": 400
+  },
+  {
+    "file": "04_documentation/reference_results/benchmark/benchmark_raw_manifest.json",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "025b4e998894acca234248fd6621e6db5c93668c031600f2c0a3c7aab344f370",
+    "bytes": 673
+  },
+  {
+    "file": "04_documentation/reference_results/benchmark/benchmark_spatial_validation.json",
+    "source": "Validated revision research input; public distribution copy",
+    "sha256": "cc16b4bbee8bb7e0ce6b9fa004b44abd0a83db552716ba905b127e880f4ecc4e",
+    "bytes": 833
+  }
+]

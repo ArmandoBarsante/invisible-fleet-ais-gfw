@@ -1,0 +1,73 @@
+Location_label,Order,Size_cat,scenario,n,metric,pct
+1 – Brooks Bridge Marina,1,Small,AIS (week-centered),2,High speed,0
+1 – Brooks Bridge Marina,1,Small,AIS (week-centered),2,Very high speed,0
+1 – Brooks Bridge Marina,1,Medium,AIS (exact-match),2,High speed,0
+1 – Brooks Bridge Marina,1,Medium,AIS (exact-match),2,Very high speed,0
+1 – Brooks Bridge Marina,1,Large,AIS (exact-match),3,High speed,0
+1 – Brooks Bridge Marina,1,Large,AIS (exact-match),3,Very high speed,0
+2 – East Bay,2,Large,ISS,3,High speed,100
+2 – East Bay,2,Large,ISS,3,Very high speed,0
+2 – East Bay,2,Large,AIS (exact-match),1,High speed,100
+2 – East Bay,2,Large,AIS (exact-match),1,Very high speed,0
+3 – Gulf Pass,3,Medium,AIS (exact-match),4,High speed,75
+3 – Gulf Pass,3,Medium,AIS (exact-match),4,Very high speed,0
+3 – Gulf Pass,3,Large,AIS (exact-match),1,High speed,100
+3 – Gulf Pass,3,Large,AIS (exact-match),1,Very high speed,0
+4 – Captain Leonard Destin Park,4,Medium,AIS (exact-match),4,High speed,0
+4 – Captain Leonard Destin Park,4,Medium,AIS (exact-match),4,Very high speed,0
+4 – Captain Leonard Destin Park,4,Large,AIS (exact-match),1,High speed,0
+4 – Captain Leonard Destin Park,4,Large,AIS (exact-match),1,Very high speed,0
+5 – Harbor Bridge Marina,5,Large,AIS (exact-match),1,High speed,0
+5 – Harbor Bridge Marina,5,Large,AIS (exact-match),1,Very high speed,0
+6 – East Pass Channel,6,Small,AIS (week-centered),3,High speed,33.33333333333333
+6 – East Pass Channel,6,Small,AIS (week-centered),3,Very high speed,0
+6 – East Pass Channel,6,Medium,AIS (exact-match),1,High speed,0
+6 – East Pass Channel,6,Medium,AIS (exact-match),1,Very high speed,0
+7 – East Pass Inlet,7,Medium,AIS (exact-match),2,High speed,0
+7 – East Pass Inlet,7,Medium,AIS (exact-match),2,Very high speed,0
+7 – East Pass Inlet,7,Large,AIS (exact-match),1,High speed,0
+7 – East Pass Inlet,7,Large,AIS (exact-match),1,Very high speed,0
+8 – Boca Ciega Bay,8,Large,AIS (exact-match),2,High speed,50
+8 – Boca Ciega Bay,8,Large,AIS (exact-match),2,Very high speed,50
+9 – Egan Park,9,Medium,AIS (exact-match),2,High speed,50
+9 – Egan Park,9,Medium,AIS (exact-match),2,Very high speed,0
+10 – Sunset Park,10,Small,AIS (week-centered),1,High speed,0
+10 – Sunset Park,10,Small,AIS (week-centered),1,Very high speed,0
+10 – Sunset Park,10,Large,AIS (whole-study),1,High speed,0
+10 – Sunset Park,10,Large,AIS (whole-study),1,Very high speed,0
+14 – Jungle Prada & de Navarez Park,14,Large,ISS,3,High speed,33.33333333333333
+14 – Jungle Prada & de Navarez Park,14,Large,ISS,3,Very high speed,33.33333333333333
+15 – North Gulf,15,Small,AIS (week-centered),4,High speed,25
+15 – North Gulf,15,Small,AIS (week-centered),4,Very high speed,0
+15 – North Gulf,15,Medium,AIS (exact-match),1,High speed,0
+15 – North Gulf,15,Medium,AIS (exact-match),1,Very high speed,0
+15 – North Gulf,15,Large,AIS (whole-study),4,High speed,25
+15 – North Gulf,15,Large,AIS (whole-study),4,Very high speed,50
+16 – Roberts Bay Bridge,16,Small,AIS (week-centered),4,High speed,0
+16 – Roberts Bay Bridge,16,Small,AIS (week-centered),4,Very high speed,0
+16 – Roberts Bay Bridge,16,Medium,AIS (exact-match),4,High speed,25
+16 – Roberts Bay Bridge,16,Medium,AIS (exact-match),4,Very high speed,0
+16 – Roberts Bay Bridge,16,Large,AIS (exact-match),2,High speed,0
+16 – Roberts Bay Bridge,16,Large,AIS (exact-match),2,Very high speed,0
+17 – South Lido Key,17,Small,AIS (week-centered),1,High speed,0
+17 – South Lido Key,17,Small,AIS (week-centered),1,Very high speed,0
+17 – South Lido Key,17,Small,AIS (whole-study),3,High speed,33.33333333333333
+17 – South Lido Key,17,Small,AIS (whole-study),3,Very high speed,33.33333333333333
+18 – New Pass Bay South,18,Small,AIS (week-centered),4,High speed,0
+18 – New Pass Bay South,18,Small,AIS (week-centered),4,Very high speed,25
+18 – New Pass Bay South,18,Medium,AIS (exact-match),1,High speed,0
+18 – New Pass Bay South,18,Medium,AIS (exact-match),1,Very high speed,0
+18 – New Pass Bay South,18,Large,AIS (exact-match),3,High speed,66.66666666666666
+18 – New Pass Bay South,18,Large,AIS (exact-match),3,Very high speed,33.33333333333333
+19 – New Pass Bridge,19,Small,AIS (week-centered),2,High speed,0
+19 – New Pass Bridge,19,Small,AIS (week-centered),2,Very high speed,0
+19 – New Pass Bridge,19,Medium,AIS (exact-match),1,High speed,0
+19 – New Pass Bridge,19,Medium,AIS (exact-match),1,Very high speed,0
+19 – New Pass Bridge,19,Large,AIS (week-centered),1,High speed,0
+19 – New Pass Bridge,19,Large,AIS (week-centered),1,Very high speed,0
+19 – New Pass Bridge,19,Large,AIS (whole-study),4,High speed,0
+19 – New Pass Bridge,19,Large,AIS (whole-study),4,Very high speed,0
+20 – South Gulf,20,Small,AIS (whole-study),3,High speed,66.66666666666666
+20 – South Gulf,20,Small,AIS (whole-study),3,Very high speed,33.33333333333333
+20 – South Gulf,20,Medium,AIS (exact-match),1,High speed,0
+20 – South Gulf,20,Medium,AIS (exact-match),1,Very high speed,100

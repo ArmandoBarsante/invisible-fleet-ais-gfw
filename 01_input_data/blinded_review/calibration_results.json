@@ -1,0 +1,358 @@
+{
+  "phase": "calibration",
+  "status": "reference_reviews_available",
+  "minimum_reviewers": 2,
+  "reference_strength": "independent agreement",
+  "expected_probability_cases": 50,
+  "resolved_probability_cases": 48,
+  "unresolved_cases": [
+    {
+      "case_id": "Cb4ad6f74f7",
+      "reviewer_count": 2,
+      "reason": "Need >=2 agreeing independent usable/unusable reviews with non-low confidence"
+    },
+    {
+      "case_id": "C021ef0030e",
+      "reviewer_count": 2,
+      "reason": "Need >=2 agreeing independent usable/unusable reviews with non-low confidence"
+    },
+    {
+      "case_id": "C0287175718",
+      "reviewer_count": 2,
+      "reason": "Need >=2 agreeing independent usable/unusable reviews with non-low confidence"
+    }
+  ],
+  "diagnostics_excluded_from_accuracy": [
+    {
+      "case_id": "C627852cc68",
+      "reference": "usable"
+    },
+    {
+      "case_id": "Cb001b75a55",
+      "reference": "unusable"
+    },
+    {
+      "case_id": "C232dd72397",
+      "reference": "usable"
+    },
+    {
+      "case_id": "C8f5302167f",
+      "reference": "usable"
+    },
+    {
+      "case_id": "Ca272f7ff53",
+      "reference": "usable"
+    },
+    {
+      "case_id": "Cc8e77361c3",
+      "reference": "usable"
+    }
+  ],
+  "repeat_consistency": [
+    {
+      "case_id": "C019394016d",
+      "reviewer": "Assessor_2",
+      "consistent": true
+    },
+    {
+      "case_id": "C0141f8812a",
+      "reviewer": "Assessor_2",
+      "consistent": true
+    },
+    {
+      "case_id": "C86590efe13",
+      "reviewer": "Assessor_2",
+      "consistent": true
+    },
+    {
+      "case_id": "C4b57418a94",
+      "reviewer": "Assessor_2",
+      "consistent": true
+    },
+    {
+      "case_id": "C0155bfc957",
+      "reviewer": "Assessor_2",
+      "consistent": true
+    },
+    {
+      "case_id": "C019394016d",
+      "reviewer": "Assessor_1",
+      "consistent": true
+    },
+    {
+      "case_id": "C0155bfc957",
+      "reviewer": "Assessor_1",
+      "consistent": true
+    },
+    {
+      "case_id": "C0141f8812a",
+      "reviewer": "Assessor_1",
+      "consistent": true
+    },
+    {
+      "case_id": "C86590efe13",
+      "reviewer": "Assessor_1",
+      "consistent": true
+    },
+    {
+      "case_id": "C4b57418a94",
+      "reviewer": "Assessor_1",
+      "consistent": true
+    }
+  ],
+  "comparisons": [
+    {
+      "threshold_pct": 0,
+      "metric": "obscured",
+      "resolved_cases": 48,
+      "acquisition_groups": 36,
+      "estimates": {
+        "bad_share_among_retained": 0.0,
+        "unobservable_retained_rate": 0.0,
+        "usable_excluded_rate": 0.3859121011438892,
+        "weighted_retention": 0.3882017126546147
+      },
+      "bootstrap": {
+        "bad_share_among_retained": {
+          "valid_replicates": 2000,
+          "percentile95": [
+            0.0,
+            0.0
+          ]
+        },
+        "unobservable_retained_rate": {
+          "valid_replicates": 1999,
+          "percentile95": [
+            0.0,
+            0.0
+          ]
+        },
+        "usable_excluded_rate": {
+          "valid_replicates": 2000,
+          "percentile95": [
+            0.1337876035752241,
+            0.6743185422314293
+          ]
+        },
+        "weighted_retention": {
+          "valid_replicates": 2000,
+          "percentile95": [
+            0.17591225791725654,
+            0.6657831452765002
+          ]
+        }
+      }
+    },
+    {
+      "threshold_pct": 10,
+      "metric": "obscured",
+      "resolved_cases": 48,
+      "acquisition_groups": 36,
+      "estimates": {
+        "bad_share_among_retained": 0.0,
+        "unobservable_retained_rate": 0.0,
+        "usable_excluded_rate": 0.26851294400963277,
+        "weighted_retention": 0.4624167459562322
+      },
+      "bootstrap": {
+        "bad_share_among_retained": {
+          "valid_replicates": 2000,
+          "percentile95": [
+            0.0,
+            0.0
+          ]
+        },
+        "unobservable_retained_rate": {
+          "valid_replicates": 1999,
+          "percentile95": [
+            0.0,
+            0.0
+          ]
+        },
+        "usable_excluded_rate": {
+          "valid_replicates": 2000,
+          "percentile95": [
+            0.04792241525365151,
+            0.5206918353670889
+          ]
+        },
+        "weighted_retention": {
+          "valid_replicates": 2000,
+          "percentile95": [
+            0.25258961933029256,
+            0.7349014953261178
+          ]
+        }
+      }
+    },
+    {
+      "threshold_pct": 20,
+      "metric": "obscured",
+      "resolved_cases": 48,
+      "acquisition_groups": 36,
+      "estimates": {
+        "bad_share_among_retained": 0.0,
+        "unobservable_retained_rate": 0.0,
+        "usable_excluded_rate": 0.22968091511137873,
+        "weighted_retention": 0.4869647954329211
+      },
+      "bootstrap": {
+        "bad_share_among_retained": {
+          "valid_replicates": 2000,
+          "percentile95": [
+            0.0,
+            0.0
+          ]
+        },
+        "unobservable_retained_rate": {
+          "valid_replicates": 1999,
+          "percentile95": [
+            0.0,
+            0.0
+          ]
+        },
+        "usable_excluded_rate": {
+          "valid_replicates": 2000,
+          "percentile95": [
+            0.008887190300403695,
+            0.4837217723552525
+          ]
+        },
+        "weighted_retention": {
+          "valid_replicates": 2000,
+          "percentile95": [
+            0.2661334305998188,
+            0.7755591478160483
+          ]
+        }
+      }
+    },
+    {
+      "threshold_pct": 0,
+      "metric": "strict_unusable",
+      "resolved_cases": 48,
+      "acquisition_groups": 36,
+      "estimates": {
+        "bad_share_among_retained": 0.0,
+        "unobservable_retained_rate": 0.0,
+        "usable_excluded_rate": 0.552077062010837,
+        "weighted_retention": 0.28315889628924834
+      },
+      "bootstrap": {
+        "bad_share_among_retained": {
+          "valid_replicates": 2000,
+          "percentile95": [
+            0.0,
+            0.0
+          ]
+        },
+        "unobservable_retained_rate": {
+          "valid_replicates": 1999,
+          "percentile95": [
+            0.0,
+            0.0
+          ]
+        },
+        "usable_excluded_rate": {
+          "valid_replicates": 2000,
+          "percentile95": [
+            0.2624302179651775,
+            0.8271743793300534
+          ]
+        },
+        "weighted_retention": {
+          "valid_replicates": 2000,
+          "percentile95": [
+            0.09239488350193356,
+            0.5401626530928634
+          ]
+        }
+      }
+    },
+    {
+      "threshold_pct": 10,
+      "metric": "strict_unusable",
+      "resolved_cases": 48,
+      "acquisition_groups": 36,
+      "estimates": {
+        "bad_share_among_retained": 0.0,
+        "unobservable_retained_rate": 0.0,
+        "usable_excluded_rate": 0.3022275737507526,
+        "weighted_retention": 0.4411037107516651
+      },
+      "bootstrap": {
+        "bad_share_among_retained": {
+          "valid_replicates": 2000,
+          "percentile95": [
+            0.0,
+            0.0
+          ]
+        },
+        "unobservable_retained_rate": {
+          "valid_replicates": 1999,
+          "percentile95": [
+            0.0,
+            0.0
+          ]
+        },
+        "usable_excluded_rate": {
+          "valid_replicates": 2000,
+          "percentile95": [
+            0.07615003469679377,
+            0.5451245187882052
+          ]
+        },
+        "weighted_retention": {
+          "valid_replicates": 2000,
+          "percentile95": [
+            0.23310267600385098,
+            0.7177506934111496
+          ]
+        }
+      }
+    },
+    {
+      "threshold_pct": 20,
+      "metric": "strict_unusable",
+      "resolved_cases": 48,
+      "acquisition_groups": 36,
+      "estimates": {
+        "bad_share_among_retained": 0.0,
+        "unobservable_retained_rate": 0.0,
+        "usable_excluded_rate": 0.25586995785671285,
+        "weighted_retention": 0.47040913415794483
+      },
+      "bootstrap": {
+        "bad_share_among_retained": {
+          "valid_replicates": 2000,
+          "percentile95": [
+            0.0,
+            0.0
+          ]
+        },
+        "unobservable_retained_rate": {
+          "valid_replicates": 1999,
+          "percentile95": [
+            0.0,
+            0.0
+          ]
+        },
+        "usable_excluded_rate": {
+          "valid_replicates": 2000,
+          "percentile95": [
+            0.024470821148625244,
+            0.5070040166207511
+          ]
+        },
+        "weighted_retention": {
+          "valid_replicates": 2000,
+          "percentile95": [
+            0.25552099082757146,
+            0.755334458597871
+          ]
+        }
+      }
+    }
+  ],
+  "interpretation": "Exploratory design-weighted rates on independently resolved sampled cases. Unresolved cases are excluded and reported; selective missingness may bias estimates. Cluster bootstrap by acquisition. No threshold chosen automatically. Do not interpret zero observed errors as proof of a zero error rate."
+}

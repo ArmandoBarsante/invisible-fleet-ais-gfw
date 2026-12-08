@@ -1,0 +1,26 @@
+Warning messages:
+1: package ‘readr’ was built under R version 4.4.3 
+2: package ‘dplyr’ was built under R version 4.4.3 
+Warning messages:
+1: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  conversion failure on 'Spearman ρ = undefined' in 'mbcsToSbcs': for ρ (U+03C1)
+2: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  conversion failure on 'Spearman ρ = -0.33' in 'mbcsToSbcs': for ρ (U+03C1)
+3: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  conversion failure on 'Spearman ρ = 0.25' in 'mbcsToSbcs': for ρ (U+03C1)
+4: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  conversion failure on 'Spearman ρ = 0.29' in 'mbcsToSbcs': for ρ (U+03C1)
+5: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  conversion failure on 'Spearman ρ = -0.06' in 'mbcsToSbcs': for ρ (U+03C1)
+6: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  conversion failure on 'Spearman ρ = 0.55' in 'mbcsToSbcs': for ρ (U+03C1)
+7: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  conversion failure on 'Spearman ρ = 0.10' in 'mbcsToSbcs': for ρ (U+03C1)
+8: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  conversion failure on 'Spearman ρ = 0.03' in 'mbcsToSbcs': for ρ (U+03C1)
+9: In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  conversion failure on 'Spearman ρ = 0.56' in 'mbcsToSbcs': for ρ (U+03C1)
+Saved:
+- 03_outputs_figures_tables/fig9_fig10/Fig9_AIS_ISS_size_agreement_corrected.png
+- 03_outputs_figures_tables/fig9_fig10/Fig9_AIS_ISS_size_agreement_corrected.pdf
+- 03_outputs_figures_tables/fig9_fig10/Fig9_statistics.csv

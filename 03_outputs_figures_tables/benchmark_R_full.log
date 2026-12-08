@@ -1,0 +1,16 @@
+205 checks passed
+Size decomposition and all percentile intervals reproduced in R
+Timestamp sensitivity, activity-day denominators and cloud-screen counts reproduced
+optical_from_messages.R PASS
+fig3_bootstrap.R PASS
+S3 sensitivity tables reproduced in R, including every numeric column
+fig3_plot.R PASS
+fig4_fig5.R PASS
+fig6.R PASS
+fig7_fig8.R PASS
+fig9.R PASS
+fig10.R PASS
+fig11.R PASS
+cloud_pixels.R PASS
+blinded_review.R PASS
+Completed in R; inputs and reference results were not overwritten.
