@@ -1,0 +1,161 @@
+REVISED STUDY DATA AND R REPRODUCTION PACKAGE
+Manuscript SRS-D-26-00437 | Public release prepared 7 December 2026
+Analytical data and results unchanged from the validated 21 October 2026 package.
+
+PURPOSE
+This package reproduces the revised analyses from the validated ISS workbooks,
+spatially assigned AIS messages, the all-speed AIS messages associated with
+optical opportunities, and the supplied Sentinel-2/WorldCover crops. The analysis
+and plotting entry points require R only. No Python installation is required.
+
+RUN
+Install the R packages listed in dependencies.csv. From the package directory:
+  Rscript 02_scripts/check_integrity.R
+  Rscript run.R --sensitivity --figures --cloud
+The command writes regenerated results under 03_outputs_figures_tables/. It does not overwrite
+inputs or reference results. run.R alone runs the primary numerical checks,
+speed/size bootstrap, size decomposition, supplementary counts, optical AIS
+pairing and the current Fig. 3 bootstrap. --sensitivity adds S3; --figures
+regenerates Figs. 2-11 and Fig. S3.1; --cloud reprocesses 2,440 scene-buffer SCL crops and the
+blinded assessment. Figure 1 is the previously prepared cartographic figure;
+Figure 2 is rebuilt from its supplied vector layout with explicit unit labels.
+Figure 1 is retained in the manuscript submission package.
+
+WHAT IS INCLUDED
+  01_input_data/iss_workbooks   Three corrected working CLEANED workbooks, including SR-RB_9.
+  01_input_data/iss            Validated row-preserving analytical tables.
+  01_input_data/ais            Spatially assigned moving AIS, effort ledger, selections,
+                      and reference MMSI-day-location units.
+  01_input_data/optical        Reconciled scene ledger and all-speed AIS message subset.
+  01_input_data/cloud          Buffer geometry, WorldCover crops, 2,440 SCL crops and
+                      2,440 visual crops, pixel metrics and source metadata.
+  01_input_data/blinded_review Final two-assessor labels, sampling keys and locked rule.
+  01_input_data/size, maps     Current figure inputs and map backgrounds.
+  01_input_data/resampling    Fixed 1-based resampling indices for exact reproduction.
+  02_scripts/        Current R implementations and portable plotting scripts.
+  04_documentation/reference_results/ Frozen analytical results and historical benchmark records.
+  04_documentation/validation/ Checks and R session evidence from this release.
+  04_documentation/provenance/ Inventory linking inputs to the revision project.
+
+DATA UNITS AND RULES
+There are 244 ISS surveys, including 10 with zero observed vessels. Speed analyses
+use 5,014 linked ISS observations; analyses by vessel size use the 4,973 linked observations with a field-estimated
+vessel size class. ISS size classes are based on visually estimated vessel
+length. AIS size classes use positive AIS-reported vessel length. The 32
+unlinked source rows are retained in the original data, not silently reintroduced.
+SPEED is already km/h; the workbook also retains SPEED_mph. Do not convert SPEED
+again. AIS speed analyses use moving-message selections, a unique nearest-location
+assignment and deduplication before aggregation. Exact/week/study totals are
+99/9,854/74,459 messages and 53/3,390/26,255 MMSI-day-location units.
+
+Optical presence uses ALL AIS speeds, including stationary records, and the
+individual buffer rule. Do not substitute the moving-speed table. The package
+contains the all-speed subset rebuilt from regional Marine Cadastre archives;
+optical_from_messages.R reproduces all 10,904 scene-window counts. Optional
+extract_optical_input.R rebuilds this compact input from regional source CSVs,
+using a user-provided area,path CSV. Those multi-GB archives are not bundled.
+
+The Fig. 3 estimand uses 54 survey-MMSI counts and 101 pings; these correspond to
+50 distinct MMSIs. Its bootstrap resamples locations within areas, retains all
+244 surveys and uses B=5,000, seed 1. The former 234-survey bootstrap is superseded
+and is not an entry point in this package.
+
+BOOTSTRAP REPRODUCTION
+The original speed, size, decomposition and cloud-screen analyses used a NumPy
+random stream. R's random generator does not produce the same draws from the
+same integer seed. To preserve the published realization, this package supplies
+the original resampling indices as data. R recalculates statistics and percentile
+intervals from the analytical observations for every draw; it does not copy
+precomputed interval endpoints. The indices are 1-based, one replicate per row.
+Fig. 3 and Figs. 4-5 retain their original native R sampling code. This release
+changes implementation, not the scientific sampling unit or eligibility rules.
+
+TABLE NUMBERING
+Historical source filenames predate the final supplementary renumbering:
+  S1_4_speed_bootstrap.csv and S1_4_size_bootstrap.csv -> Table S1.4
+  S1_5_decomposition_*.csv -> Table S1.5
+  S1_3_activity.csv -> Table S1.6
+  S2_4_screen_check.csv -> Table S2.1
+  S2_2_pairing.csv -> Table S2.2
+  blinded_review inputs/outputs -> Table S2.3
+  sensitivity_agreement/diagnostics.csv -> Tables S3.1-S3.2
+The mapping avoids interpreting historical filenames as the published numbering.
+
+SCOPE AND LIMITS
+The standard run is offline and makes no downloads. It reproduces processing of
+provided crops, not upstream satellite acquisition or GFW detector training.
+GFW detections are a third-party processed product. The original regional AIS
+archives, GFW annual releases and satellite source catalogs remain external
+acquisition sources; source identifiers and manifests are retained. Blinded
+analysis reuses the original independent decisions; it is not a new human review.
+
+R BENCHMARK
+Run Rscript 02_scripts/benchmark.R after the analysis to measure temporal selection,
+speed bootstrap and local cloud screening. The runner uses macOS /usr/bin/time -l.
+Three serial fresh processes per component were measured on 20 October 2026.
+R startup, libraries, input reading, calculation, checks and output writing are
+included. Inputs and outputs were on internal storage; OS cache state was not
+controlled. 04_documentation/validation/R_benchmark includes each run, summary and environment.
+Medians were 3.02 s (temporal), 2.26 s (bootstrap), and 12.19 s (cloud).
+Maximum process RSS across runs was 299.5, 172.4 and 259.4 MiB respectively.
+Table S1.7 now uses these R measurements for those three components. The earlier
+AIS spatial measurements were already performed in R on an external exFAT drive
+and remain unchanged. Different storage and timing boundaries preclude a direct
+language-performance comparison with the historical implementation.
+04_documentation/reference_results/benchmark retains the historical records for provenance; these
+are not the performance measurements of the R port. Historical Python sources
+remain in the internal revision audit, outside this R-only execution package.
+
+FIGURE EXPORTS
+PNG and PDF exports can differ in font embedding across operating systems.
+Figures 9-10 use Arial for PNG and standard Helvetica for portable PDF output;
+scientific values, sample sizes and classifications are unchanged. The current
+manuscript figure exports remain in the separate submission package.
+
+ATTRIBUTION
+AIS: U.S. Marine Cadastre / U.S. Coast Guard. GFW Sentinel-2 vessel detections:
+2023 v5 (10.5281/zenodo.16364665), 2024 v6 (10.5281/zenodo.16366408).
+WorldCover: ESA WorldCover 2021 v200, water class 80.
+© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021)
+processed by ESA WorldCover consortium. Original providers' terms apply.
+
+21 OCTOBER EDITORIAL UPDATE
+The 15–40 km/h category is labelled high speed throughout the submission.
+Internal variable names such as fast and pct_fast are retained as stable data
+keys; their thresholds and numerical results are unchanged. Updated figure
+labels are generated in R. Prospective AccessAIS transfer metrics are in
+04_documentation/validation/acquisition; they do not replace analytical input data.
+
+AUTHOR-CONFIRMED TIME CORRECTIONS, 21 OCTOBER 2026
+Five Destin survey intervals were extended to include their assigned observations.
+Eight observations in D-EPC_B_14 were corrected from 08:xx to 09:xx on 18 October
+2024. The author confirmed these corrections; original source files remain in
+the internal audit. All 5,014 linked observations now fall within their survey
+intervals. Total effort is 241.783333 hours. No vessel observations were removed.
+AIS selections, optical opportunities in the study ledger, and primary speed,
+size and representation estimates are unchanged. The obsolete timestamp
+sensitivity table was withdrawn; current S1 tables run from S1.1 to S1.7.
+Tables of effort and Figs. S1.1, S1.6 and S1.7 reflect the corrected durations.
+Rscript 02_scripts/s1_effort_figures.R regenerates those figures and rate statistics.
+Corrections and source/working hashes are recorded in 04_documentation/provenance/time_corrections/.
+
+REPOSITORY RELEASE — 21 OCTOBER 2026
+This release accompanies the final submission package after the author-confirmed
+ISS time corrections. Use these distributed working data and run.R, rather than
+older scripts or archived working folders. No manuscript text or reviewer letters
+are needed to run the analyses. 04_documentation/validation/VALIDATION.txt records the release test.
+manifest.csv contains current distributed-file SHA-256 checksums; source_inventory
+records the public input checksums. Historical correction hashes are explicitly
+labelled as internal-source hashes; public hashes are supplied separately.
+
+QUICK START
+1. Extract the ZIP into a writable directory.
+2. Install packages listed in dependencies.csv (tested versions are recorded).
+3. In that directory run: Rscript 02_scripts/check_integrity.R
+4. Run: Rscript run.R --sensitivity --figures --cloud
+5. Inspect 03_outputs_figures_tables/verification.json and the component logs under 03_outputs_figures_tables/.
+The integrity test applies to the delivered files before rerunning analyses.
+Regeneration can change logs, graphics metadata and session information without
+changing scientific values; the analytical checks in run.R assess those values.
+Raw multi-GB regional AIS exports and satellite acquisition are not required for
+this offline release test; upstream data-source references are given above.

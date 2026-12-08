@@ -1,0 +1,26 @@
+[
+  {
+    "file": "01_input_data/iss_workbooks/Destin_CLEANED.xlsx",
+    "historical_internal_before_sha256": "061f5d6e2aa58037586f854393d3fa40a7ff7c11d9a37bdb98b68a315a0b69f9",
+    "historical_internal_corrected_sha256": "d57ec7398e31fb5f28f43270415847d25a6d8c4b903cdb142d6823891e7fe1e3",
+    "public_distribution_sha256": "e9ded913de7c0a6038189d6f4f0f3ee538ba77ecdd8c46c25294117f858ec366"
+  },
+  {
+    "file": "01_input_data/ais/effort_ledger.csv",
+    "historical_internal_before_sha256": "341e9d8034e3960ad33ee06ae3880f75848d2385e73e02f1f5d83f9632dd74e4",
+    "historical_internal_corrected_sha256": "a288e5280fc99b81cb1e47f08583f5e4e6bc77321dce347f04018ec15533c4d0",
+    "public_distribution_sha256": "8377f071d6485708c5393af6d6ea9c6d4dfc2d3a9d4d9e3488e70acbc116988d"
+  },
+  {
+    "file": "01_input_data/fig3/survey_inputs_244.csv",
+    "historical_internal_before_sha256": "2f92c52b8126f782048f4f0a1932b9bb935c1ef7122e0079181a056b66313c38",
+    "historical_internal_corrected_sha256": "c868a5d40531a64c1c5d5848d6a5b4c321aee2c0a189765c17a178af7ec0a917",
+    "public_distribution_sha256": "977b4519951852dd3fc6a5b23e74cfd0b79c5169cfedfac1038cdea195da6594"
+  },
+  {
+    "file": "01_input_data/iss/ISS_speed_5014_records.csv",
+    "historical_internal_before_sha256": "b842878d682e9edc473b3c05750630a0635588c0f8a206ddc97499a296023746",
+    "historical_internal_corrected_sha256": "604af74fcba1effb71721e4b4a7b01cbeb6046d4501603d0b596891615ec1a56",
+    "public_distribution_sha256": "fb0c2fb4318e7e2bda96b8dca0089e8540033d432149e3122e6428da34dd4de6"
+  }
+]

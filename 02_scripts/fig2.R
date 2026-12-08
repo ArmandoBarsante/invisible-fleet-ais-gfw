@@ -1,0 +1,5 @@
+library(xml2);library(magick)
+x<-read_xml('01_input_data/fig2/layout.svg');nodes<-xml_find_all(x,'//*[local-name()="text"]')
+pairs<-c('Sentinel-2 optical data'='Sentinel-2 optical data (GFW)','Low <15'='Low <15 km/h','Fast 15–40'='High 15–40 km/h','Very high >40'='Very high >40 km/h','Small <8'='Small <8 m','Medium 8–16'='Medium 8–16 m','Large >16'='Large >16 m','AIS only, Sentinel-2 only'='AIS only, GFW only','detections during surveys'='GFW detections during surveys')
+for(n in nodes){t<-xml_text(n);if(t%in%names(pairs)){xml_text(n)<-pairs[[t]];if(t=='Sentinel-2 optical data')xml_attr(n,'style')<-gsub('29.16px','25px',xml_attr(n,'style'),fixed=TRUE);if(t%in%c('Low <15','Fast 15–40','Very high >40'))xml_attr(n,'style')<-gsub('22.68px','18px',xml_attr(n,'style'),fixed=TRUE)}}
+dir.create('03_outputs_figures_tables/fig2',showWarnings=FALSE);write_xml(x,'03_outputs_figures_tables/fig2/Figure_02.svg');im<-image_read('03_outputs_figures_tables/fig2/Figure_02.svg',density=144);image_write(im,'03_outputs_figures_tables/fig2/Figure_02.png',format='png');image_write(im,'03_outputs_figures_tables/fig2/Figure_02.tif',format='tiff',compression='lzw')

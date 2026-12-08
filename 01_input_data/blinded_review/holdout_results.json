@@ -1,0 +1,112 @@
+{
+  "phase": "holdout",
+  "status": "reference_reviews_available",
+  "minimum_reviewers": 2,
+  "reference_strength": "independent agreement",
+  "expected_probability_cases": 17,
+  "resolved_probability_cases": 15,
+  "unresolved_cases": [
+    {
+      "case_id": "C995acb7917",
+      "reviewer_count": 2,
+      "reason": "Need >=2 agreeing independent usable/unusable reviews with non-low confidence"
+    },
+    {
+      "case_id": "C005d025f6f",
+      "reviewer_count": 2,
+      "reason": "Need >=2 agreeing independent usable/unusable reviews with non-low confidence"
+    },
+    {
+      "case_id": "C0475563237",
+      "reviewer_count": 2,
+      "reason": "Need >=2 agreeing independent usable/unusable reviews with non-low confidence"
+    }
+  ],
+  "diagnostics_excluded_from_accuracy": [
+    {
+      "case_id": "Ccdb663c4c7",
+      "reference": "usable"
+    },
+    {
+      "case_id": "C9517edd42b",
+      "reference": "unusable"
+    }
+  ],
+  "repeat_consistency": [
+    {
+      "case_id": "C2c85bc78d1",
+      "reviewer": "Assessor_2",
+      "consistent": true
+    },
+    {
+      "case_id": "C16a523c7ae",
+      "reviewer": "Assessor_2",
+      "consistent": true
+    },
+    {
+      "case_id": "C0475563237",
+      "reviewer": "Assessor_2",
+      "consistent": true
+    },
+    {
+      "case_id": "C16a523c7ae",
+      "reviewer": "Assessor_1",
+      "consistent": true
+    },
+    {
+      "case_id": "C2c85bc78d1",
+      "reviewer": "Assessor_1",
+      "consistent": true
+    },
+    {
+      "case_id": "C0475563237",
+      "reviewer": "Assessor_1",
+      "consistent": false
+    }
+  ],
+  "comparisons": [
+    {
+      "threshold_pct": 10,
+      "metric": "obscured",
+      "resolved_cases": 15,
+      "acquisition_groups": 12,
+      "estimates": {
+        "bad_share_among_retained": 0.0,
+        "unobservable_retained_rate": 0.0,
+        "usable_excluded_rate": 0.03846153846153847,
+        "weighted_retention": 0.6056808688387636
+      },
+      "bootstrap": {
+        "bad_share_among_retained": {
+          "valid_replicates": 2000,
+          "percentile95": [
+            0.0,
+            0.0
+          ]
+        },
+        "unobservable_retained_rate": {
+          "valid_replicates": 1766,
+          "percentile95": [
+            0.0,
+            0.0
+          ]
+        },
+        "usable_excluded_rate": {
+          "valid_replicates": 2000,
+          "percentile95": [
+            0.0035621070280843934,
+            0.16717043765059705
+          ]
+        },
+        "weighted_retention": {
+          "valid_replicates": 2000,
+          "percentile95": [
+            0.21897387343707886,
+            0.984616991643454
+          ]
+        }
+      }
+    }
+  ],
+  "interpretation": "Exploratory design-weighted rates on independently resolved sampled cases. Unresolved cases are excluded and reported; selective missingness may bias estimates. Cluster bootstrap by acquisition. No threshold chosen automatically. Do not interpret zero observed errors as proof of a zero error rate."
+}

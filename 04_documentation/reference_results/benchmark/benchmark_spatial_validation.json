@@ -1,0 +1,56 @@
+[
+  {
+    "area": "Destin",
+    "repeat": "1",
+    "rows": 49098,
+    "matched": true
+  },
+  {
+    "area": "Destin",
+    "repeat": "2",
+    "rows": 49098,
+    "matched": true
+  },
+  {
+    "area": "Destin",
+    "repeat": "3",
+    "rows": 49098,
+    "matched": true
+  },
+  {
+    "area": "St. Petersburg",
+    "repeat": "1",
+    "rows": 16178,
+    "matched": true
+  },
+  {
+    "area": "St. Petersburg",
+    "repeat": "2",
+    "rows": 16178,
+    "matched": true
+  },
+  {
+    "area": "St. Petersburg",
+    "repeat": "3",
+    "rows": 16178,
+    "matched": true
+  },
+  {
+    "area": "Sarasota",
+    "repeat": "1",
+    "rows": 19664,
+    "matched": true
+  },
+  {
+    "area": "Sarasota",
+    "repeat": "2",
+    "rows": 19664,
+    "matched": true
+  },
+  {
+    "area": "Sarasota",
+    "repeat": "3",
+    "rows": 19664,
+    "matched": true
+  }
+]
