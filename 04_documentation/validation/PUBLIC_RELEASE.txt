@@ -1,8 +1,0 @@
-PUBLIC RELEASE VALIDATION — 21 OCTOBER 2026
-
-Full command: Rscript run.R --sensitivity --figures --cloud
-Result: PASS on the public distribution copy.
-211 primary numerical checks passed. Size decomposition and supplementary
-sensitivity results reproduced. Optical pairing and local cloud screening
-completed; Figures 2–11 and supplementary figure scripts completed.
-See release_run.log for component results.

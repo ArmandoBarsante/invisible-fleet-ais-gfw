@@ -1,9 +1,0 @@
-type,id,row,field,before,after
-observation,D-EPC_B_14,1676,TIME_DETECTED / Timestamp,08:10:00,09:10:00
-observation,D-EPC_B_14,1677,TIME_DETECTED / Timestamp,08:11:00,09:11:00
-observation,D-EPC_B_14,1678,TIME_DETECTED / Timestamp,08:11:00,09:11:00
-observation,D-EPC_B_14,1679,TIME_DETECTED / Timestamp,08:17:00,09:17:00
-observation,D-EPC_B_14,1680,TIME_DETECTED / Timestamp,08:19:00,09:19:00
-observation,D-EPC_B_14,1681,TIME_DETECTED / Timestamp,08:24:00,09:24:00
-observation,D-EPC_B_14,1682,TIME_DETECTED / Timestamp,08:35:00,09:35:00
-observation,D-EPC_B_14,1687,TIME_DETECTED / Timestamp,08:46:00,09:46:00
