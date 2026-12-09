@@ -15,4 +15,4 @@ for(metric in c('Pi','Mi')){plots<-list();for(area in c('Destin','St. Petersburg
 }
 write_csv(bind_rows(stats),file.path(O,'survey_activity.csv'));write_csv(h,file.path(O,'monthly_effort.csv'))
 byloc<-e%>%group_by(Area,STRATUM_CODE)%>%summarise(n_surveys=n(),minutes=sum(duration_minutes),ISS_records=sum(Vi),.groups='drop')
-write_csv(byloc,'01_input_data/iss/ISS_effort_by_location.csv');print(bind_rows(stats));cat('Total hours',sum(e$hours),'\n')
+write_csv(byloc,file.path(O,'ISS_effort_by_location.csv'));print(bind_rows(stats));cat('Total hours',sum(e$hours),'\n')

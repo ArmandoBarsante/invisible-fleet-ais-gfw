@@ -4,3 +4,5 @@
 .Rproj.user/
 Rplots.pdf
 *.tmp
+
+/03_outputs_figures_tables/

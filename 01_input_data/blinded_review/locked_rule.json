@@ -1,6 +1,0 @@
-{
-  "threshold": 10,
-  "metric": "obscured",
-  "rationale": "In calibration, 10% and 20% local water-obscured thresholds retained no unanimously unobservable probability cases; 10% excludes only 3.9 percentage points more unanimously usable cases than 20%, while avoiding a high-concern discordant case at 10.8% obscured (one reviewer unusable/high, the other uncertain/low). The 0% rule excluded substantially more usable cases. Choose 10% as a conservative balance before holdout assessment.",
-  "calibration_sha256": "7c399a9fb1727979d376b717f801665f9165c4811a6be4c61401da62215cf858"
-}
